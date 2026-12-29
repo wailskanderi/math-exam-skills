@@ -9,23 +9,23 @@
 
 ---
 
-## ✨ What's Included
+## ✨ محتوى المستودع (المهارات الخمس)
 
-| Skill | Output Folder | Description |
+| المهارة (Skill) | المجلد الناتج | الوصف |
 | :--- | :--- | :--- |
-| [`exam`](./exam/SKILL.md) | `<exam_dir>/exam/` | Arabic RTL XeLaTeX exam subject (`subject_2026_TM.tex` + PDF + graph assets) |
-| [`correction`](./correction/SKILL.md) | `<exam_dir>/corr/` | Official grading scale & concise correction table using `tabularray` (`longtblr`) |
-| [`detailled_correction`](./detailled_correction/SKILL.md) | `<exam_dir>/corr_detailled/` | Step-by-step detailed correction with full derivations & inline point badges |
-| [`presentation`](./presentation/SKILL.md) | `<exam_dir>/presentation/` | Self-contained interactive RTL HTML slide presentation (`index.html`) + launcher |
-| [`presentation_pdf`](./presentation_pdf/SKILL.md) | `<exam_dir>/presentation_pdf/` | Printable XeLaTeX PDF review report (`*_compte_rendu.tex` + PDF + compile script) |
+| [`exam`](./exam/SKILL.md) | `<exam_dir>/exam/` | توليد موضوع الفرض أو الاختبار باللغة العربية (RTL) بصيغة XeLaTeX وPDF مع المنحنيات والرسومات |
+| [`correction`](./correction/SKILL.md) | `<exam_dir>/corr/` | توليد الإجابة النموذجية وسلّم التنقيط في جدول منظم باستخدام `tabularray` (`longtblr`) |
+| [`detailled_correction`](./detailled_correction/SKILL.md) | `<exam_dir>/corr_detailled/` | توليد التصحيح المفصل خطوة بخطوة مع الشروحات والتنقيط الجزئي لكل مرحلة |
+| [`presentation`](./presentation/SKILL.md) | `<exam_dir>/presentation/` | توليد عرض تفاعلي HTML (`index.html`) لمناقشة الفرض داخل القسم مع ملف تشغيل مباشر |
+| [`presentation_pdf`](./presentation_pdf/SKILL.md) | `<exam_dir>/presentation_pdf/` | توليد تقرير عرض حال قابل للطباعة بصيغة PDF (`*_compte_rendu.tex`) مع سكريبت التجميع |
 
-Each skill includes its own `references/` folder with real, working `.tex` / `.html` / `.sh` reference files so AI agents preserve exact RTL layouts, font fallback chains, `polyglossia` + `unicode-math` fixes, `tabularray` borders, and `tcolorbox` headers.
+كل مهارة تحتوي على مجلد `references/` يضم ملفات مرجعية حقيقية (`.tex` و`.html` و`.sh`) مأخوذة من نموذج جاهز لـ **3 تقني رياضي**، حتى يحافظ وكيل الذكاء الاصطناعي على نفس التنسيق، الخطوط العربية، `polyglossia` + `unicode-math`، الجداول، وترويسة الوزارة الجزائرية.
 
 ---
 
-## 🤖 Compatible AI Agents
+## 🤖 الوكلاء المتوافقة
 
-Works seamlessly with:
+تعمل هذه المهارات بسلاسة مع:
 - **Antigravity**
 - **Claude Code**
 - **Gemini CLI**
@@ -33,30 +33,30 @@ Works seamlessly with:
 - **Cursor**
 - **Windsurf**
 - **GitHub Copilot**
-- Any other agentic AI that supports `SKILL.md` skills
+- جميع وكلاء الذكاء الاصطناعي الأخرى الداعمة لملفات `SKILL.md`
 
 ---
 
-## ⚙️ Prerequisites (Automatic Check)
+## ⚙️ المتطلبات (فحص تلقائي)
 
-Before any skill executes, it checks that the following tools are installed:
+قبل أن تبدأ أي مهارة بالعمل، تتحقق تلقائياً من تثبيت الأدوات التالية:
 
 - **Node.js** (`node`)
 - **Python 3** (`python3` / `python`)
 - **MiKTeX** (`miktex` / `initexmf` / `miktex-console`)
 - **XeLaTeX** (`xelatex`)
 
-Run the included OS-aware checker:
+لتشغيل أداة الفحص مباشرة:
 
 ```bash
 python3 check_prerequisites.py
 ```
 
-If anything is missing, it detects your OS (`Linux`, `macOS`, or `Windows`) and prints the official public download links automatically.
+في حال نقص أي أداة، تتعرف الأداة على نظام التشغيل (**Windows** أو **macOS** أو **Linux**) وتعرض لك روابط التحميل الرسمية مباشرة.
 
 ---
 
-## 📁 Typical Generated Output
+## 📁 هيكلة المجلدات الناتجة
 
 ```text
 <exam_dir>/
@@ -85,21 +85,21 @@ If anything is missing, it detects your OS (`Linux`, `macOS`, or `Windows`) and 
 
 ---
 
-## 🚀 Quick Start
+## 🚀 طريقة الاستخدام السريع
 
-1. Clone this repository:
+1. استنساخ المستودع:
    ```bash
    git clone https://github.com/wailskanderi/math-exam-skills.git
    ```
-2. Verify prerequisites:
+2. التحقق من المتطلبات:
    ```bash
    cd math-exam-skills
    python3 check_prerequisites.py
    ```
-3. Point your AI agent to any skill folder (`exam`, `correction`, `detailled_correction`, `presentation`, or `presentation_pdf`) and ask it to generate your exam package!
+3. وجّه وكيل الذكاء الاصطناعي إلى إحدى المهارات (`exam`، `correction`، `detailled_correction`، `presentation`، أو `presentation_pdf`) واطلب منه إنشاء ملفات فرضك أو اختبارك.
 
 ---
 
-## 📜 Author
+## 👨‍🏫 المؤلف
 
-Created by **Wail Skanderi** (`@wailskanderi`) — Wilaya 29 (Mascara), Algeria.
+من إعداد **وائل سكندري** (`@wailskanderi`) — ولاية معسكر (29)، الجزائر.
