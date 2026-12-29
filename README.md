@@ -1,39 +1,43 @@
+<div dir="rtl">
+
 # math-exam-skills
 
-> مهارات (Skills) لتوليد فروض واختبارات رياضيات عربية (RTL) بـ XeLaTeX: الموضوع، سلّم التنقيط، التصحيح المفصل، عرض HTML، وتقرير PDF مع فحص تلقائي للمتطلبات. متوافقة مع Antigravity وClaude Code وGemini CLI وCodex وCursor وWindsurf وGitHub Copilot وكل وكلاء الذكاء الاصطناعي.
+> مهارات (<bdi>Skills</bdi>) لتوليد فروض واختبارات رياضيات عربية (<bdi>RTL</bdi>) بـ <bdi>XeLaTeX</bdi>: الموضوع، سلّم التنقيط، التصحيح المفصل، عرض <bdi>HTML</bdi>، وتقرير <bdi>PDF</bdi> مع فحص تلقائي للمتطلبات. متوافقة مع <bdi>Antigravity</bdi> و<bdi>Claude Code</bdi> و<bdi>Gemini CLI</bdi> و<bdi>Codex</bdi> و<bdi>Cursor</bdi> و<bdi>Windsurf</bdi> و<bdi>GitHub Copilot</bdi> وكل وكلاء الذكاء الاصطناعي.
 
-![XeLaTeX](https://img.shields.io/badge/XeLaTeX-Arabic%20RTL-008080?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-LTS-339933?style=flat-square&logo=node.js&logoColor=white)
-![Agent Skills](https://img.shields.io/badge/AI-Agent%20Skills-7C3AED?style=flat-square)
+<p align="center" dir="ltr">
+  <img src="https://img.shields.io/badge/XeLaTeX-Arabic%20RTL-008080?style=flat-square" alt="XeLaTeX">
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Node.js-LTS-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/AI-Agent%20Skills-7C3AED?style=flat-square" alt="Agent Skills">
+</p>
 
 ---
 
 ## ✨ محتوى المستودع (المهارات الخمس)
 
-| المهارة (Skill) | المجلد الناتج | الوصف |
+| المهارة (<bdi>Skill</bdi>) | المجلد الناتج | الوصف |
 | :--- | :--- | :--- |
-| [`exam`](./exam/SKILL.md) | `<exam_dir>/exam/` | توليد موضوع الفرض أو الاختبار باللغة العربية (RTL) بصيغة XeLaTeX وPDF مع المنحنيات والرسومات |
-| [`correction`](./correction/SKILL.md) | `<exam_dir>/corr/` | توليد الإجابة النموذجية وسلّم التنقيط في جدول منظم باستخدام `tabularray` (`longtblr`) |
-| [`detailled_correction`](./detailled_correction/SKILL.md) | `<exam_dir>/corr_detailled/` | توليد التصحيح المفصل خطوة بخطوة مع الشروحات والتنقيط الجزئي لكل مرحلة |
-| [`presentation`](./presentation/SKILL.md) | `<exam_dir>/presentation/` | توليد عرض تفاعلي HTML (`index.html`) لمناقشة الفرض داخل القسم مع ملف تشغيل مباشر |
-| [`presentation_pdf`](./presentation_pdf/SKILL.md) | `<exam_dir>/presentation_pdf/` | توليد تقرير عرض حال قابل للطباعة بصيغة PDF (`*_compte_rendu.tex`) مع سكريبت التجميع |
+| <bdi>[`exam`](./exam/SKILL.md)</bdi> | <bdi>`<exam_dir>/exam/`</bdi> | توليد موضوع الفرض أو الاختبار باللغة العربية بصيغة <bdi>XeLaTeX</bdi> و<bdi>PDF</bdi> مع المنحنيات والرسومات |
+| <bdi>[`correction`](./correction/SKILL.md)</bdi> | <bdi>`<exam_dir>/corr/`</bdi> | توليد الإجابة النموذجية وسلّم التنقيط في جدول منظم باستخدام <bdi>`tabularray`</bdi> (<bdi>`longtblr`</bdi>) |
+| <bdi>[`detailled_correction`](./detailled_correction/SKILL.md)</bdi> | <bdi>`<exam_dir>/corr_detailled/`</bdi> | توليد التصحيح المفصل خطوة بخطوة مع الشروحات والتنقيط الجزئي لكل مرحلة |
+| <bdi>[`presentation`](./presentation/SKILL.md)</bdi> | <bdi>`<exam_dir>/presentation/`</bdi> | توليد عرض تفاعلي <bdi>HTML</bdi> (<bdi>`index.html`</bdi>) لمناقشة الفرض داخل القسم مع ملف تشغيل مباشر |
+| <bdi>[`presentation_pdf`](./presentation_pdf/SKILL.md)</bdi> | <bdi>`<exam_dir>/presentation_pdf/`</bdi> | توليد تقرير عرض حال قابل للطباعة بصيغة <bdi>PDF</bdi> (<bdi>`*_compte_rendu.tex`</bdi>) مع سكريبت التجميع |
 
-كل مهارة تحتوي على مجلد `references/` يضم ملفات مرجعية حقيقية (`.tex` و`.html` و`.sh`) مأخوذة من نموذج جاهز لـ **3 تقني رياضي**، حتى يحافظ وكيل الذكاء الاصطناعي على نفس التنسيق، الخطوط العربية، `polyglossia` + `unicode-math`، الجداول، وترويسة الوزارة الجزائرية.
+كل مهارة تحتوي على مجلد <bdi>`references/`</bdi> يضم ملفات مرجعية حقيقية (<bdi>`.tex`</bdi> و<bdi>`.html`</bdi> و<bdi>`.sh`</bdi>) مأخوذة من نموذج جاهز لقسم **3 تقني رياضي**، حتى يحافظ وكيل الذكاء الاصطناعي على نفس التنسيق، الخطوط العربية، <bdi>`polyglossia`</bdi> + <bdi>`unicode-math`</bdi>، الجداول، وترويسة الوزارة الجزائرية.
 
 ---
 
 ## 🤖 الوكلاء المتوافقة
 
 تعمل هذه المهارات بسلاسة مع:
-- **Antigravity**
-- **Claude Code**
-- **Gemini CLI**
-- **OpenAI Codex**
-- **Cursor**
-- **Windsurf**
-- **GitHub Copilot**
-- جميع وكلاء الذكاء الاصطناعي الأخرى الداعمة لملفات `SKILL.md`
+- <bdi>**Antigravity**</bdi>
+- <bdi>**Claude Code**</bdi>
+- <bdi>**Gemini CLI**</bdi>
+- <bdi>**OpenAI Codex**</bdi>
+- <bdi>**Cursor**</bdi>
+- <bdi>**Windsurf**</bdi>
+- <bdi>**GitHub Copilot**</bdi>
+- جميع وكلاء الذكاء الاصطناعي الأخرى الداعمة لملفات <bdi>`SKILL.md`</bdi>
 
 ---
 
@@ -41,22 +45,28 @@
 
 قبل أن تبدأ أي مهارة بالعمل، تتحقق تلقائياً من تثبيت الأدوات التالية:
 
-- **Node.js** (`node`)
-- **Python 3** (`python3` / `python`)
-- **MiKTeX** (`miktex` / `initexmf` / `miktex-console`)
-- **XeLaTeX** (`xelatex`)
+- <bdi>**Node.js**</bdi> (<bdi>`node`</bdi>)
+- <bdi>**Python 3**</bdi> (<bdi>`python3`</bdi> / <bdi>`python`</bdi>)
+- <bdi>**MiKTeX**</bdi> (<bdi>`miktex`</bdi> / <bdi>`initexmf`</bdi> / <bdi>`miktex-console`</bdi>)
+- <bdi>**XeLaTeX**</bdi> (<bdi>`xelatex`</bdi>)
 
 لتشغيل أداة الفحص مباشرة:
+
+<div dir="ltr">
 
 ```bash
 python3 check_prerequisites.py
 ```
+
+</div>
 
 في حال نقص أي أداة، تتعرف الأداة على نظام التشغيل (**Windows** أو **macOS** أو **Linux**) وتعرض لك روابط التحميل الرسمية مباشرة.
 
 ---
 
 ## 📁 هيكلة المجلدات الناتجة
+
+<div dir="ltr">
 
 ```text
 <exam_dir>/
@@ -83,23 +93,39 @@ python3 check_prerequisites.py
     └── compile_presentation_pdf.sh
 ```
 
+</div>
+
 ---
 
 ## 🚀 طريقة الاستخدام السريع
 
 1. استنساخ المستودع:
-   ```bash
-   git clone https://github.com/wailskanderi/math-exam-skills.git
-   ```
+
+<div dir="ltr">
+
+```bash
+git clone https://github.com/wailskanderi/math-exam-skills.git
+```
+
+</div>
+
 2. التحقق من المتطلبات:
-   ```bash
-   cd math-exam-skills
-   python3 check_prerequisites.py
-   ```
-3. وجّه وكيل الذكاء الاصطناعي إلى إحدى المهارات (`exam`، `correction`، `detailled_correction`، `presentation`، أو `presentation_pdf`) واطلب منه إنشاء ملفات فرضك أو اختبارك.
+
+<div dir="ltr">
+
+```bash
+cd math-exam-skills
+python3 check_prerequisites.py
+```
+
+</div>
+
+3. وجّه وكيل الذكاء الاصطناعي إلى إحدى المهارات (<bdi>`exam`</bdi>، <bdi>`correction`</bdi>، <bdi>`detailled_correction`</bdi>، <bdi>`presentation`</bdi>، أو <bdi>`presentation_pdf`</bdi>) واطلب منه إنشاء ملفات فرضك أو اختبارك.
 
 ---
 
 ## 👨‍🏫 المؤلف
 
-من إعداد **وائل سكندري** (`@wailskanderi`) — ولاية معسكر (29)، الجزائر.
+من إعداد وائل سكندري (<bdi>@wailskanderi</bdi>) — استاذ تعليم ثانوي رياضيات ولاية معسكر ، الجزائر.
+
+</div>
