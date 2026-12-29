@@ -1,0 +1,292 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[fleqn]{amsmath}
+\usepackage{amssymb}
+\usepackage{tikz}
+\usepackage{graphicx}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{tabularray}
+\usepackage{siunitx}
+\usepackage{pifont}
+\newcommand{\bacMath}[1]{\mbox{\ensuremath{\displaystyle #1}}}
+\newcommand{\bacMod}[1]{\ [#1]}
+\usepackage{enumitem}
+\usepackage{geometry}
+\geometry{a4paper, left=1cm, right=1cm, top=0.8cm, bottom=0.8cm, includehead, includefoot}
+
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\setlength{\headheight}{20pt}
+
+\usepackage{unicode-math}
+\IfFontExistsTF{Cambria Math}{
+    \setmathfont{Cambria Math}
+}{
+    \IfFontExistsTF{TeX Gyre Pagella Math}{
+        \setmathfont{TeX Gyre Pagella Math}
+    }{
+        \setmathfont{Latin Modern Math}
+    }
+}
+
+\usepackage{polyglossia}
+\setmainlanguage[numerals=maghrib]{arabic}
+\setotherlanguage{french}
+
+\IfFontExistsTF{Arabic Transparent}{
+    \setmainfont[Scale=1.05,BoldFont={Arabic Transparent},BoldFeatures={FakeBold=3}]{Arabic Transparent}
+    \newfontfamily\arabicfont[Script=Arabic,Scale=1.05,BoldFont={Arabic Transparent},BoldFeatures={FakeBold=3}]{Arabic Transparent}
+    \newfontfamily\arabicfontsf[Script=Arabic,Scale=1.05,BoldFont={Arabic Transparent},BoldFeatures={FakeBold=3}]{Arabic Transparent}
+}{
+    \IfFontExistsTF{Amiri}{
+        \setmainfont[Scale=1.05]{Amiri}
+        \newfontfamily\arabicfont[Script=Arabic,Scale=1.05]{Amiri}
+        \newfontfamily\arabicfontsf[Script=Arabic,Scale=1.05]{Amiri}
+    }{
+        \setmainfont[Scale=1.05]{Noto Sans Arabic}
+        \newfontfamily\arabicfont[Script=Arabic,Scale=1.05]{Noto Sans Arabic}
+        \newfontfamily\arabicfontsf[Script=Arabic,Scale=1.05]{Noto Sans Arabic}
+    }
+}
+
+% Fix for polyglossia overriding operator font
+\makeatletter
+\def\operator@font{\mathgroup\symoperators}
+\makeatother
+
+\newcommand{\points}[1]{\hfill \text{(\bacMath{#1} ن)}}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.5pt}
+\fancyhead[C]{\footnotesize \textbf{الإجابة النموذجية للفرض الأول \ \ // \ \ الشعبة: الثالثة تقني رياضي \ \ // \ \ ثانوية المجاهد المرحوم عدة بركان مختار \ \ // \ \ دورة: 2027}}
+\fancyfoot[C]{صفحة \thepage\ من \pageref{LastPage}}
+
+\fancypagestyle{plain}{
+    \fancyhf{}
+    \renewcommand{\headrulewidth}{0pt}
+    \renewcommand{\footrulewidth}{0.5pt}
+    \fancyfoot[C]{صفحة \thepage\ من \pageref{LastPage}}
+}
+
+% Customize tabularray captions and remove continuation text
+\DefTblrTemplate{contfoot-text}{default}{}
+\DefTblrTemplate{conthead-text}{default}{}
+\DefTblrTemplate{remark-tag}{default}{}
+\DefTblrTemplate{remark-sep}{default}{}
+\DefTblrTemplate{caption}{default}{}
+\DefTblrTemplate{capcont}{default}{}
+
+\begin{document}
+\thispagestyle{plain}
+
+\vspace*{-2.5cm}
+\begin{center}
+    \textbf{الجمهورية الجزائرية الديمقراطية الشعبية} \\
+    \textbf{وزارة التربية الوطنية}
+\end{center}
+
+\noindent \textbf{مديرية التربية لولاية معسكر}\hfill \textbf{ثانوية المجاهد المرحوم عدة بركان مختار} \\
+\noindent \textbf{الإجابة النموذجية وسلّم التنقيط للفرض الأول}\hfill \textbf{السنة الدراسية: 2026-2027} \\
+\noindent \textbf{الشعبة: الثالثة تقني رياضي}\hfill \textbf{المدة: ساعتين}
+
+\vspace{0.4cm}
+\begin{longtblr}[
+    remark{ملاحظة} = {تُقبل كل طريقة صحيحة أخرى.},
+]{
+    colspec = {|[1pt]Q[l, 1.3cm]|X[l]|Q[c, 1.8cm]|Q[c, 1.4cm]|},
+    row{1,2} = {font=\bfseries, c},
+    hlines = {0.5pt},
+    vlines = {0.5pt},
+    hline{1,3} = {1pt},
+    vline{1,5} = {1pt},
+    rowsep = 1.6mm,
+    colsep = 2.2mm,
+}
+    \SetCell[r=2]{c} & \SetCell[r=2]{c} عناصر الإجابة & \SetCell[c=2]{c} العلامة \\
+    & & مجزأة & المجموع \\
+    \SetCell[c=4]{c, font=\bfseries} الجزء الأول: قراءة بيانية (\bacMath{01.50} ن) \\
+    \RL{1)} & \textbf{وضعية المنحنى \bacMath{(C_h)} بالنسبة إلى المستقيم \bacMath{(D)}:}
+    \par من القراءة البيانية نلاحظ أن:
+    \par • على المجال \bacMath{]-\infty; \alpha[}: المنحنى \bacMath{(C_h)} يقع تماماً فوق المستقيم \bacMath{(D)}.
+    \par • عند \bacMath{x = \alpha}: المنحنى \bacMath{(C_h)} يقطع المستقيم \bacMath{(D)}.
+    \par • على المجال \bacMath{]\alpha; +\infty[}: المنحنى \bacMath{(C_h)} يقع تماماً تحت المستقيم \bacMath{(D)}.
+    &
+    \par \num{0.25}
+    \par \num{0.25}
+    \par \num{0.25}
+    & \num{00.75} \\
+    \RL{2)} & \textbf{استنتاج إشارة \bacMath{g(x)} على \bacMath{\mathbb{R}}:}
+    \par لدينا: \bacMath{g(x) = e^{-x} - x + 1 = e^{-x} - (x - 1) = h(x) - y_{(D)}}.
+    \par وعليه فإن إشارة \bacMath{g(x)} هي إشارة الفرق \bacMath{h(x) - y_{(D)}}:
+    \par • من أجل \bacMath{x \in ]-\infty; \alpha[}: \bacMath{(C_h)} فوق \bacMath{(D) \implies h(x) > y_{(D)} \implies g(x) > 0}.
+    \par • من أجل \bacMath{x = \alpha}: \bacMath{(C_h)} يقطع \bacMath{(D) \implies g(\alpha) = 0}.
+    \par • من أجل \bacMath{x \in ]\alpha; +\infty[}: \bacMath{(C_h)} تحت \bacMath{(D) \implies h(x) < y_{(D)} \implies g(x) < 0}.
+    \par\centering\begin{tikzpicture}[scale=0.75]
+    \draw (0,0) rectangle (7,1.2); \draw (2,0) -- (2,1.2); \draw (0,0.6) -- (7,0.6);
+    \node at (1,0.9) {\bacMath{\displaystyle x}}; \node at (2.5,0.9) {\bacMath{\displaystyle -\infty}}; \node at (4.5,0.9) {\bacMath{\displaystyle \alpha}}; \node at (6.5,0.9) {\bacMath{\displaystyle +\infty}};
+    \node at (1,0.3) {\bacMath{\displaystyle g(x)}}; \node at (3.5,0.3) {\bacMath{\displaystyle +}}; \node at (4.5,0.3) {\bacMath{\displaystyle 0}}; \node at (5.5,0.3) {\bacMath{\displaystyle -}};
+    \draw (4.5,0) -- (4.5,0.6);
+    \end{tikzpicture}\par
+    &
+    \par \num{0.25}
+    \par \num{0.25}
+    \par \num{0.25}
+    & \num{00.75} \\
+
+    \SetCell[c=4]{c, font=\bfseries} الجزء الثاني: دراسة دالة (\bacMath{18.50} ن) \\
+    \RL{1)} & \textbf{التحقق من العبارة:}
+    \par \bacMath{\displaystyle f(x) = (x-2)e^x - x + 2 = (x-2)e^x - (x-2) = (x-2)(e^x-1)}. & \num{0.50} & \SetCell[r=3]{c} \num{02.50} \\
+    \RL{1) أ)} & \textbf{حساب النهايات:}
+    \par \bacMath{\displaystyle \lim\limits_{x \to -\infty} f(x) = \lim\limits_{x \to -\infty} (x-2)(e^x-1) = +\infty} لأن \bacMath{\displaystyle \lim\limits_{x \to -\infty}(x-2)=-\infty} و \bacMath{\displaystyle \lim\limits_{x \to -\infty}(e^x-1)=-1}.
+    \par \bacMath{\displaystyle \lim\limits_{x \to +\infty} f(x) = \lim\limits_{x \to +\infty} (x-2)(e^x-1) = +\infty} لأن \bacMath{\displaystyle \lim\limits_{x \to +\infty}(x-2)=+\infty} و \bacMath{\displaystyle \lim\limits_{x \to +\infty}(e^x-1)=+\infty}.
+    &
+    \par \num{0.50}
+    \par \num{0.50}
+    & \\
+    \RL{1) ب)} & \textbf{نقط التقاطع مع محور الفواصل:}
+    \par نحل المعادلة \bacMath{\displaystyle f(x)=0 \iff (x-2)(e^x-1)=0}.
+    \par إما \bacMath{\displaystyle x-2=0 \implies x=2} أو \bacMath{\displaystyle e^x-1=0 \implies x=0}.
+    \par إذن نقطتا التقاطع هما \bacMath{\displaystyle A(0;0)} و \bacMath{\displaystyle B(2;0)}.
+    &
+    \par \num{0.50}
+    \par \num{0.50}
+    & \\
+    \RL{2) أ)} & \textbf{حساب المشتقة:} الدالة \bacMath{\displaystyle f} قابلة للاشتقاق على \bacMath{\displaystyle \mathbb{R}}، ولدينا:
+    \par \bacMath{\displaystyle f'(x) = 1 \cdot e^x + (x-2)e^x - 1 = (x-1)e^x - 1}.
+    \par بإخراج \bacMath{\displaystyle -e^x} عاملاً مشتركاً:
+    \par \bacMath{\displaystyle f'(x) = -e^x \left[ e^{-x} - (x-1) \right] = -e^x (e^{-x}-x+1) = -e^x g(x)}.
+    &
+    \par \num{0.50}
+    \par \num{0.50}
+    & \SetCell[r=2]{c} \num{03.00} \\
+    \RL{2) ب)} & \textbf{اتجاه التغير وجدول التغيرات:}
+    \par بما أن \bacMath{\displaystyle e^x > 0} فإن إشارة \bacMath{\displaystyle f'(x)} هي عكس إشارة \bacMath{\displaystyle g(x)}.
+    \par إذن \bacMath{\displaystyle f} متناقصة تماماً على \bacMath{\displaystyle ]-\infty;\alpha]} ومتزايدة تماماً على \bacMath{\displaystyle [\alpha;+\infty[}.
+    \par\centering\begin{tikzpicture}[xscale=1, yscale=1]
+    \draw[line width=0.6pt] (0,0) rectangle (8.5,3.8);
+    \draw[line width=0.6pt] (2.0,0) -- (2.0,3.8);
+    \draw[line width=0.6pt] (0,3.0) -- (8.5,3.0);
+    \draw[line width=0.6pt] (0,2.2) -- (8.5,2.2);
+    \node at (1.0,3.4) {\bacMath{\displaystyle x}};
+    \node at (2.8,3.4) {\bacMath{\displaystyle -\infty}};
+    \node at (5.25,3.4) {\bacMath{\displaystyle \alpha}};
+    \node at (7.7,3.4) {\bacMath{\displaystyle +\infty}};
+    \node at (1.0,2.6) {\bacMath{\displaystyle f'(x)}};
+    \node at (3.8,2.6) {\bacMath{\displaystyle -}};
+    \node at (5.25,2.6) {\bacMath{\displaystyle 0}};
+    \draw[line width=0.5pt] (5.25,2.2) -- (5.25,3.0);
+    \node at (6.7,2.6) {\bacMath{\displaystyle +}};
+    \node at (1.0,1.1) {\bacMath{\displaystyle f(x)}};
+    \node at (2.8,1.75) {\bacMath{\displaystyle +\infty}};
+    \node at (5.25,0.35) {\bacMath{\displaystyle f(\alpha)}};
+    \node at (7.7,1.75) {\bacMath{\displaystyle +\infty}};
+    \draw[->, >=stealth, line width=0.8pt] (3.3,1.6) -- (4.7,0.5);
+    \draw[->, >=stealth, line width=0.8pt] (5.8,0.5) -- (7.2,1.6);
+    \end{tikzpicture}\par
+    &
+    \par \num{0.50}
+    \par \num{0.50}
+    \par \num{0.50}
+    \par \num{0.50}
+    & \\
+    \RL{3) أ)} & \textbf{المستقيم المقارب المائل:}
+    \par \bacMath{\displaystyle \lim\limits_{x \to -\infty} [f(x)-(-x+2)] = \lim\limits_{x \to -\infty} (x-2)e^x = \lim\limits_{x \to -\infty} (xe^x - 2e^x) = 0-0 = 0}.
+    \par إذن المستقيم \bacMath{\displaystyle (\Delta): y=-x+2} مقارب مائل للمنحنى \bacMath{\displaystyle (C_f)} عند \bacMath{\displaystyle -\infty}.
+    &
+    \par \num{0.50}
+    \par \num{0.50}
+    & \SetCell[r=2]{c} \num{02.00} \\
+    \RL{3) ب)} & \textbf{الوضع النسبي للمنحنى \bacMath{\displaystyle (C_f)} بالنسبة إلى \bacMath{\displaystyle (\Delta)}:}
+    \par إشارة الفرق \bacMath{\displaystyle f(x)-(-x+2) = (x-2)e^x} من إشارة \bacMath{\displaystyle x-2} (لأن \bacMath{\displaystyle e^x > 0}).
+    \par\centering\begin{tikzpicture}[xscale=1, yscale=1]
+    \draw[line width=0.6pt] (0,0) rectangle (8.6,2.7);
+    \draw[line width=0.6pt] (2.2,0) -- (2.2,2.7);
+    \draw[line width=0.6pt] (0,1.9) -- (8.6,1.9);
+    \draw[line width=0.6pt] (0,1.1) -- (8.6,1.1);
+    \node at (1.1,2.3) {\bacMath{\displaystyle x}};
+    \node at (2.9,2.3) {\bacMath{\displaystyle -\infty}};
+    \node at (5.4,2.3) {\bacMath{\displaystyle 2}};
+    \node at (7.9,2.3) {\bacMath{\displaystyle +\infty}};
+    \node at (1.1,1.5) {\bacMath{\displaystyle f(x)-y}};
+    \node at (3.8,1.5) {\bacMath{\displaystyle -}};
+    \node at (5.4,1.5) {\bacMath{\displaystyle 0}};
+    \draw[line width=0.5pt] (5.4,1.1) -- (5.4,1.9);
+    \node at (7.0,1.5) {\bacMath{\displaystyle +}};
+    \node at (1.1,0.55) {\textbf{\footnotesize الوضعية}};
+    \node at (3.42,0.55) {\footnotesize \bacMath{\displaystyle (C_f)} تحت \bacMath{\displaystyle (\Delta)}};
+    \draw[line width=0.6pt, fill=gray!12] (4.65,0.08) -- (6.15,0.08) -- (5.4,1.1) -- cycle;
+    \node at (5.4,0.45) {\textbf{\footnotesize يقطع}};
+    \node at (7.38,0.55) {\footnotesize \bacMath{\displaystyle (C_f)} فوق \bacMath{\displaystyle (\Delta)}};
+    \end{tikzpicture}\par
+    &
+    \par \num{0.50}
+    \par \num{0.50}
+    & \\
+    \RL{4)} & \textbf{نقطة الانعطاف:}
+    \par الدالة المشتقة الأولى: \bacMath{\displaystyle f'(x) = (x-1)e^x-1}.
+    \par المشتقة الثانية: \bacMath{\displaystyle f''(x) = 1 \cdot e^x + (x-1)e^x = xe^x}.
+    \par تنعدم عند \bacMath{\displaystyle x=0} وتغير إشارتها (سالبة قبل 0 وموجبة بعده).
+    \par إذن النقطة \bacMath{\displaystyle \Omega(0; f(0)) = \Omega(0; 0)} هي نقطة انعطاف للمنحنى \bacMath{\displaystyle (C_f)}.
+    &
+    \par \num{0.50}
+    \par \num{0.50}
+    & \num{01.00} \\
+    \RL{5)} & \textbf{المماس \bacMath{\displaystyle (T)} الموازي لـ \bacMath{\displaystyle (\Delta)}:}
+    \par \bacMath{\displaystyle (T) \parallel (\Delta) \iff f'(x_0) = -1 \iff -e^{x_0}g(x_0) = -1 \iff e^{-x_0} = g(x_0)}.
+    \par \bacMath{\displaystyle e^{-x_0} = e^{-x_0}-x_0+1 \iff -x_0+1=0 \iff x_0=1}.
+    \par حساب الترتيب: \bacMath{\displaystyle f(1) = (1-2)e^1-1+2 = -e+1}.
+    \par معادلة المماس: \bacMath{\displaystyle (T): y = -(x-1)+(-e+1) \implies (T): y = -x+2-e}.
+    &
+    \par \num{0.50}
+    \par \num{0.50}
+    \par \num{0.50}
+    & \num{01.50} \\
+    \RL{6)} & \textbf{تبيان عبارة \bacMath{\displaystyle f(\alpha)} وحصرها:}
+    \par لدينا \bacMath{\displaystyle g(\alpha)=0 \iff e^{-\alpha}-\alpha+1=0 \iff e^\alpha = \frac{1}{\alpha-1}}.
+    \par \bacMath{\displaystyle f(\alpha) = (\alpha-2)(e^\alpha-1) = (\alpha-2)\left(\frac{1}{\alpha-1}-1\right) = -\frac{(\alpha-2)^2}{\alpha-1}}.
+    \par \textbf{الحصر:} \bacMath{\displaystyle 1.27 < \alpha < 1.28 \implies 0.27 < \alpha-1 < 0.28} و \bacMath{\displaystyle -0.73 < \alpha-2 < -0.72}.
+    \par بالتربيع والقسمة نجد: \bacMath{\displaystyle 1.85 < \frac{(\alpha-2)^2}{\alpha-1} < 1.97}.
+    \par ومنه: \bacMath{\displaystyle -1.97 < f(\alpha) < -1.85}.
+    &
+    \par \num{0.50}
+    \par \num{0.50}
+    \par \num{0.50}
+    \par \num{0.50}
+    \par \num{0.50}
+    \par \num{0.50}
+    & \num{03.00} \\
+    \RL{7)} & \textbf{الرسم:} رسم المستقيمين \bacMath{\displaystyle (\Delta)} و \bacMath{\displaystyle (T)} والمنحنى \bacMath{\displaystyle (C_f)}.
+    \par\centering\includegraphics[width=0.45\textwidth]{exo1.png}\par
+    &
+    \par \num{0.50}
+    \par \num{0.50}
+    \par \num{0.50}
+    \par \num{0.50}
+    & \num{02.00} \\
+    \RL{8)} & \textbf{المناقشة البيانية المائلة:}
+    \par المعادلة تكافئ \bacMath{\displaystyle (x-2)(e^x-1) = -x+m \iff f(x) = -x+m}.
+    \par وهي فواصل نقط تقاطع \bacMath{\displaystyle (C_f)} مع المستقيمات ذات المعادلة \bacMath{\displaystyle y=-x+m}:
+    \par - إذا كان \bacMath{\displaystyle m \in ]-\infty; 2-e[}: لا توجد حلول.
+    \par - إذا كان \bacMath{\displaystyle m = 2-e}: حل وحيد موجب مضاعف (\bacMath{\displaystyle x=1}).
+    \par - إذا كان \bacMath{\displaystyle m \in ]2-e; 0[}: حلان موجبان متمايزان.
+    \par - إذا كان \bacMath{\displaystyle m = 0}: حلان، أحدهما معدوم (\bacMath{\displaystyle x=0}) والآخر موجب.
+    \par - إذا كان \bacMath{\displaystyle m \in ]0; 2[}: حلان مختلفان في الإشارة (أحدهما سالب والآخر موجب).
+    \par - إذا كان \bacMath{\displaystyle m \in [2; +\infty[}: حل وحيد موجب.
+    &
+    \par \num{0.50}
+    \par \num{0.50}
+    \par \num{0.50}
+    \par \num{0.50}
+    \par \num{0.50}
+    \par \num{0.50}
+    \par \num{0.50}
+    & \num{03.50} \\
+\end{longtblr}
+
+\end{document}
+

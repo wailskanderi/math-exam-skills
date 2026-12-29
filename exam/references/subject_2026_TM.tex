@@ -1,0 +1,173 @@
+\documentclass[12pt,a4paper]{article}
+\linespread{1.08}
+\usepackage[fleqn]{amsmath}
+\usepackage{amssymb}
+\usepackage{tikz}
+\usepackage{graphicx}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins}
+
+\newcommand{\bacMath}[1]{\mbox{\ensuremath{\displaystyle #1}}}
+\newcommand{\bacMod}[1]{\ [#1]}
+\usepackage{enumitem}
+\setlist[enumerate,1]{label=\textbf{\arabic*)}, nosep, itemsep=1.5pt, parsep=0pt, before=\vspace{1pt}, after=\vspace{1pt}}
+\setlist[enumerate,2]{label=\textbf{\alph* -}, nosep, itemsep=1.5pt, parsep=0pt, before=\vspace{1pt}, after=\vspace{1pt}}
+\setlist[enumerate,3]{label=\textbf{\alph* -}, nosep, itemsep=1.5pt, parsep=0pt, before=\vspace{1pt}, after=\vspace{1pt}}
+\setlist[itemize]{nosep, itemsep=1.5pt, parsep=0pt, before=\vspace{1pt}, after=\vspace{1pt}}
+\usepackage{geometry}
+\geometry{a4paper, left=1cm, right=1cm, top=0.5cm, bottom=0.5cm, includehead, includefoot}
+
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\setlength{\headheight}{17pt}
+
+\usepackage{unicode-math}
+\IfFontExistsTF{Cambria Math}{
+    \setmathfont{Cambria Math}
+}{
+    \IfFontExistsTF{TeX Gyre Pagella Math}{
+        \setmathfont{TeX Gyre Pagella Math}
+    }{
+        \setmathfont{Latin Modern Math}
+    }
+}
+
+\usepackage{polyglossia}
+\setmainlanguage[numerals=maghrib]{arabic}
+\setotherlanguage{french}
+
+\IfFontExistsTF{Arabic Transparent}{
+    \setmainfont[Scale=1.05,BoldFont={Arabic Transparent},BoldFeatures={FakeBold=3}]{Arabic Transparent}
+    \newfontfamily\arabicfont[Script=Arabic,Scale=1.05,BoldFont={Arabic Transparent},BoldFeatures={FakeBold=3}]{Arabic Transparent}
+    \newfontfamily\arabicfontsf[Script=Arabic,Scale=1.05,BoldFont={Arabic Transparent},BoldFeatures={FakeBold=3}]{Arabic Transparent}
+}{
+    \IfFontExistsTF{Amiri}{
+        \setmainfont[Scale=1.05]{Amiri}
+        \newfontfamily\arabicfont[Script=Arabic,Scale=1.05]{Amiri}
+        \newfontfamily\arabicfontsf[Script=Arabic,Scale=1.05]{Amiri}
+    }{
+        \setmainfont[Scale=1.05]{Noto Sans Arabic}
+        \newfontfamily\arabicfont[Script=Arabic,Scale=1.05]{Noto Sans Arabic}
+        \newfontfamily\arabicfontsf[Script=Arabic,Scale=1.05]{Noto Sans Arabic}
+    }
+}
+
+% Fix for polyglossia overriding operator font
+\makeatletter
+\def\operator@font{\mathgroup\symoperators}
+\makeatother
+
+\newcommand{\points}[1]{\hfill \text{(\bacMath{#1} ن)}}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.5pt}
+\fancyhead[C]{\footnotesize \textbf{الفرض الأول في مادة: الرياضيات \ \ // \ \ الشعبة: الثالثة تقني رياضي \ \ // \ \ ثانوية المجاهد المرحوم عدة بركان مختار \ \ // \ \ دورة: 2027}}
+\fancyfoot[C]{صفحة \thepage\ من \pageref{LastPage}}
+
+\fancypagestyle{plain}{
+    \fancyhf{}
+    \renewcommand{\headrulewidth}{0pt}
+    \renewcommand{\footrulewidth}{0.5pt}
+    \fancyfoot[C]{صفحة \thepage\ من \pageref{LastPage}}
+}
+
+\newtcolorbox{exobox}{
+    colback=gray!15,
+    colframe=gray!15,
+    sharp corners,
+    boxrule=0pt,
+    width=\linewidth,
+    left=5pt,
+    right=5pt,
+    top=4pt,
+    bottom=4pt
+}
+\newcommand{\partHeader}[1]{
+    \begin{exobox}
+        \begin{flushright}
+            \textbf{#1}
+        \end{flushright}
+    \end{exobox}
+}
+
+\begin{document}
+\thispagestyle{plain}
+
+\vspace*{-2cm}
+\begin{center}
+    \textbf{الجمهورية الجزائرية الديمقراطية الشعبية} \\
+    \textbf{وزارة التربية الوطنية}
+\end{center}
+
+\noindent \textbf{مديرية التربية لولاية معسكر}\hfill \textbf{ثانوية المجاهد المرحوم عدة بركان مختار} \\
+\noindent \textbf{الفرض الأول للفصل الأول في مادة: الرياضيات}\hfill \textbf{السنة الدراسية: 2026-2027} \\
+\noindent \textbf{الشعبة: الثالثة تقني رياضي}\hfill \textbf{المدة: ساعتين}
+
+\hrule
+\vspace{0.15cm}
+
+\partHeader{الجزء الأول: (\bacMath{01.5} نقطة)}
+
+\noindent
+\begin{minipage}[t]{0.70\linewidth}
+\bacMath{(C_h)} التمثيل البياني للدالة \bacMath{h} المعرّفة على \bacMath{\mathbb{R}} بـ: \bacMath{h(x) = e^{-x}} 
+و \bacMath{(D)} المستقيم ذو المعادلة \bacMath{y = x - 1}، و \bacMath{\alpha} فاصلة نقطة تقاطع \bacMath{(C_h)} و \bacMath{(D)}، كما في الشكل المقابل.
+
+\vspace{0.25cm}
+\textbf{بقراءة بيانية:} حدّد حسب قيم العدد الحقيقي \bacMath{x} إشارة \bacMath{g(x)} حيث: \bacMath{g(x) = e^{-x} - x + 1}.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.28\linewidth}
+\centering
+\vspace{0pt}
+\includegraphics[width=\linewidth]{graph_part1_gebrai.png}
+\end{minipage}
+
+\vspace{0.15cm}
+\partHeader{الجزء الثاني: (\bacMath{18.5} نقطة)}
+
+\bacMath{f} الدالة العددية المعرفة على \bacMath{\mathbb{R}} بـ:
+\bacMath{f(x)=(x-2)e^x-x+2}. \\
+\bacMath{(C_f)} تمثيلها البياني في المستوي المنسوب إلى المعلم المتعامد والمتجانس \bacMath{(O;\vec{i},\vec{j})}.
+\begin{enumerate}[label=\textbf{\arabic*)}]
+\item بين أنه من أجل كل عدد حقيقي \bacMath{\displaystyle x} من \bacMath{\displaystyle \mathbb{R}} فإن:
+\bacMath{\displaystyle f(x)=(x-2)(e^x-1)}.
+\begin{enumerate}[label=\textbf{\alph* -}]
+\item احسب \bacMath{\displaystyle \lim\limits_{x \to -\infty} f(x)} و \bacMath{\displaystyle \lim\limits_{x \to +\infty} f(x)}.
+\item أوجد نقط تقاطع المنحنى \bacMath{\displaystyle (C_f)} مع حامل محور الفواصل.
+\end{enumerate}
+\item 
+\begin{enumerate}[label=\textbf{\alph* -}]
+\item بين أنه من أجل كل عدد حقيقي \bacMath{\displaystyle x} من \bacMath{\displaystyle \mathbb{R}} فإن:
+\bacMath{\displaystyle f'(x)=-e^x g(x)}.
+\item استنتج أن الدالة \bacMath{\displaystyle f} متزايدة تماماً على المجال \bacMath{\displaystyle [\alpha;+\infty[} ومتناقصة تماماً على المجال \bacMath{\displaystyle ]-\infty;\alpha]}، ثم شكل جدول تغيراتها.
+\end{enumerate}
+\item 
+\begin{enumerate}[label=\textbf{\alph* -}]
+\item بين أن المستقيم \bacMath{\displaystyle (\Delta)} ذو المعادلة \bacMath{\displaystyle y=-x+2} مقارب مائل للمنحنى \bacMath{\displaystyle (C_f)} عند \bacMath{\displaystyle -\infty}. \\
+(يُعطى: \bacMath{\displaystyle \lim\limits_{x \to -\infty} x e^x = 0}).
+\item ادرس الوضع النسبي للمنحنى \bacMath{\displaystyle (C_f)} بالنسبة إلى المستقيم \bacMath{\displaystyle (\Delta)}.
+\end{enumerate}
+\item بين أن المنحنى \bacMath{\displaystyle (C_f)} يقبل نقطة انعطاف \bacMath{\displaystyle \Omega} يُطلب تعيين إحداثياتها.
+\item بين أن المنحنى \bacMath{\displaystyle (C_f)} يقبل مماساً \bacMath{\displaystyle (T)} موازياً للمستقيم \bacMath{\displaystyle (\Delta)}، يطلب تعيين معادلة له.
+\item بين أن:
+\bacMath{\displaystyle f(\alpha)=-\frac{(\alpha-2)^2}{\alpha-1}}،
+ثم استنتج حصراً لـ \bacMath{\displaystyle f(\alpha)}. \quad (علماً أن: \bacMath{\displaystyle 1.27 < \alpha < 1.28}).
+\item ارسم المستقيمين \bacMath{\displaystyle (\Delta)} و \bacMath{\displaystyle (T)} ثم المنحنى \bacMath{\displaystyle (C_f)}. \quad (يُعطى \bacMath{\displaystyle f(\alpha) \approx -1.86}).
+\item ناقش بيانيا وحسب قيم الوسيط الحقيقي \bacMath{\displaystyle m} عدد وإشارة حلول المعادلة:
+\bacMath{\displaystyle (x-2)(e^x-1)+x=m}.
+\end{enumerate}
+
+\vspace{0.2cm}
+\begin{center}
+    \textbf{انتهى الموضوع}
+\end{center}
+
+\end{document}
+

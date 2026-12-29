@@ -1,0 +1,345 @@
+\documentclass[12pt,a4paper]{article}
+\linespread{1.5}
+\usepackage[fleqn]{amsmath}
+\usepackage{amssymb}
+\usepackage{tikz}
+\usepackage{graphicx}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins}
+
+\newcommand{\bacMath}[1]{\mbox{\ensuremath{\displaystyle #1}}}
+\newcommand{\bacMod}[1]{\ [#1]}
+\usepackage{enumitem}
+\usepackage{geometry}
+\geometry{a4paper, left=1cm, right=1cm, top=1cm, bottom=1cm, includehead, includefoot}
+
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\setlength{\headheight}{20pt}
+
+\usepackage{unicode-math}
+\IfFontExistsTF{Cambria Math}{
+    \setmathfont{Cambria Math}
+}{
+    \IfFontExistsTF{TeX Gyre Pagella Math}{
+        \setmathfont{TeX Gyre Pagella Math}
+    }{
+        \setmathfont{Latin Modern Math}
+    }
+}
+
+\usepackage{polyglossia}
+\setmainlanguage[numerals=maghrib]{arabic}
+\setotherlanguage{french}
+
+\IfFontExistsTF{Arabic Transparent}{
+    \setmainfont[Scale=1.05,BoldFont={Arabic Transparent},BoldFeatures={FakeBold=3}]{Arabic Transparent}
+    \newfontfamily\arabicfont[Script=Arabic,Scale=1.05,BoldFont={Arabic Transparent},BoldFeatures={FakeBold=3}]{Arabic Transparent}
+    \newfontfamily\arabicfontsf[Script=Arabic,Scale=1.05,BoldFont={Arabic Transparent},BoldFeatures={FakeBold=3}]{Arabic Transparent}
+}{
+    \IfFontExistsTF{Amiri}{
+        \setmainfont[Scale=1.05]{Amiri}
+        \newfontfamily\arabicfont[Script=Arabic,Scale=1.05]{Amiri}
+        \newfontfamily\arabicfontsf[Script=Arabic,Scale=1.05]{Amiri}
+    }{
+        \setmainfont[Scale=1.05]{Noto Sans Arabic}
+        \newfontfamily\arabicfont[Script=Arabic,Scale=1.05]{Noto Sans Arabic}
+        \newfontfamily\arabicfontsf[Script=Arabic,Scale=1.05]{Noto Sans Arabic}
+    }
+}
+
+\makeatletter
+\def\operator@font{\mathgroup\symoperators}
+\makeatother
+
+\newcommand{\points}[1]{\hfill \text{(\bacMath{#1} ن)}}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.5pt}
+\fancyhead[C]{\footnotesize \textbf{الإجابة النموذجية المفصلة للفرض الأول \ \ // \ \ الشعبة: الثالثة تقني رياضي \ \ // \ \ ثانوية المجاهد المرحوم عدة بركان مختار \ \ // \ \ دورة: 2027}}
+\fancyfoot[C]{صفحة \thepage\ من \pageref{LastPage}}
+
+\fancypagestyle{plain}{
+    \fancyhf{}
+    \renewcommand{\headrulewidth}{0pt}
+    \renewcommand{\footrulewidth}{0.5pt}
+    \fancyfoot[C]{صفحة \thepage\ من \pageref{LastPage}}
+}
+
+\begin{document}
+\thispagestyle{plain}
+
+\vspace*{-2cm}
+\begin{center}
+    \textbf{الجمهورية الجزائرية الديمقراطية الشعبية} \\
+    \textbf{وزارة التربية الوطنية}
+\end{center}
+
+\noindent \textbf{مديرية التربية لولاية معسكر}\hfill \textbf{ثانوية المجاهد المرحوم عدة بركان مختار} \\
+\noindent \textbf{الإجابة النموذجية المفصلة للفرض الأول في مادة: الرياضيات}\hfill \textbf{السنة الدراسية: 2026-2027} \\
+\noindent \textbf{الشعبة: الثالثة تقني رياضي}\hfill \textbf{المدة: ساعتين}
+\vspace{0.4cm}
+
+\section*{\textbf{الجزء الأول: قراءة بيانية (\bacMath{01.50} ن)}}
+
+المنحنى \bacMath{(C_h)} في الشكل المقابل هو التمثيل البياني للدالة \bacMath{h} المعرفة على \bacMath{\mathbb{R}} بـ: \bacMath{h(x) = e^{-x}}، والمستقيم \bacMath{(D)} هو المستقيم ذو المعادلة \bacMath{y = x - 1}، و \bacMath{\alpha} هي فاصلة نقطة تقاطع \bacMath{(C_h)} و \bacMath{(D)} حيث \bacMath{1.27 < \alpha < 1.28}.
+
+\begin{center}
+\includegraphics[width=0.45\textwidth]{graph_part1_gebrai.png}
+\end{center}
+
+\begin{enumerate}
+\item \textbf{تحديد وضعية المنحنى \bacMath{(C_h)} بالنسبة إلى المستقيم \bacMath{(D)}:} \points{00.75}
+\begin{itemize}
+\item بقراءة بيانية من الشكل:
+\item على المجال \bacMath{]-\infty; \alpha[}: نلاحظ أن المنحنى \bacMath{(C_h)} يقع تماماً \textbf{فوق} المستقيم \bacMath{(D)}. \points{0.25}
+\item عند النقطة ذات الفاصلة \bacMath{\alpha}: المنحنى \bacMath{(C_h)} \textbf{يقطع} المستقيم \bacMath{(D)}. \points{0.25}
+\item على المجال \bacMath{]\alpha; +\infty[}: نلاحظ أن المنحنى \bacMath{(C_h)} يقع تماماً \textbf{تحت} المستقيم \bacMath{(D)}. \points{0.25}
+\end{itemize}
+
+\item \textbf{استنتاج إشارة \bacMath{g(x)} على \bacMath{\mathbb{R}} حيث \bacMath{g(x) = e^{-x} - x + 1}:} \points{00.75}
+\begin{itemize}
+\item نلاحظ أن: \points{0.25}
+$$g(x) = e^{-x} - x + 1 = e^{-x} - (x - 1) = h(x) - y_{(D)}$$
+حيث \bacMath{y_{(D)} = x - 1} هي معادلة المستقيم \bacMath{(D)}، و \bacMath{h(x) = e^{-x}} هي عبارة الدالة الممثلة بالمنحنى \bacMath{(C_h)}.
+\item إذن إشارة \bacMath{g(x)} على \bacMath{\mathbb{R}} تتحدد مباشرة من إشارة الفرق \bacMath{h(x) - y_{(D)}}، أي من الوضعية النسبية لـ \bacMath{(C_h)} والمستقيم \bacMath{(D)}: \points{0.25}
+\begin{itemize}
+\item من أجل كل \bacMath{x \in ]-\infty; \alpha[}: المنحنى \bacMath{(C_h)} فوق \bacMath{(D)}، أي \bacMath{h(x) > y_{(D)} \implies g(x) > 0}.
+\item من أجل \bacMath{x = \alpha}: المنحنى \bacMath{(C_h)} يقطع \bacMath{(D)}، أي \bacMath{h(\alpha) = y_{(D)} \implies g(\alpha) = 0}.
+\item من أجل كل \bacMath{x \in ]\alpha; +\infty[}: المنحنى \bacMath{(C_h)} تحت \bacMath{(D)}، أي \bacMath{h(x) < y_{(D)} \implies g(x) < 0}.
+\end{itemize}
+\end{itemize}
+
+\textbf{جدول إشارة \bacMath{g(x)} على \bacMath{\mathbb{R}}:} \points{0.25}
+\begin{center}
+\begin{tikzpicture}[scale=0.85]
+\draw (0,0) rectangle (8,1.2);
+\draw (2.2,0) -- (2.2,1.2);
+\draw (0,0.6) -- (8,0.6);
+\node at (1.1,0.9) {\bacMath{x}};
+\node at (2.8,0.9) {\bacMath{-\infty}};
+\node at (5.1,0.9) {\bacMath{\alpha}};
+\node at (7.4,0.9) {\bacMath{+\infty}};
+\node at (1.1,0.3) {\bacMath{g(x)}};
+\node at (3.9,0.3) {\bacMath{+}};
+\node at (5.1,0.3) {\bacMath{0}};
+\node at (6.3,0.3) {\bacMath{-}};
+\draw (5.1,0) -- (5.1,0.6);
+\end{tikzpicture}
+\end{center}
+\end{enumerate}
+
+\vspace{0.3cm}
+\section*{\textbf{الجزء الثاني: دراسة دالة (\bacMath{18.50} ن)}}
+
+\bacMath{f} الدالة العددية المعرفة على \bacMath{\mathbb{R}} بـ: \bacMath{f(x) = (x-2)e^x - x + 2}.
+
+\begin{enumerate}
+\item \textbf{تبيان أنه من أجل كل \bacMath{x \in \mathbb{R}} فإن \bacMath{f(x) = (x-2)(e^x - 1)}:} \points{0.50}
+$$f(x) = (x-2)e^x - (x-2) = (x-2)(e^x - 1)$$
+
+\begin{enumerate}
+\item \textbf{حساب النهايتين \bacMath{\lim\limits_{x \to -\infty} f(x)} و \bacMath{\lim\limits_{x \to +\infty} f(x)}:} \points{01.00}
+\begin{itemize}
+\item \bacMath{\lim\limits_{x \to -\infty} f(x) = \lim\limits_{x \to -\infty} (x-2)(e^x - 1) = +\infty} لأن: \points{0.50}
+$$\lim\limits_{x \to -\infty} (x-2) = -\infty \quad \text{و} \quad \lim\limits_{x \to -\infty} (e^x - 1) = -1 \implies (-\infty) \times (-1) = +\infty$$
+\item \bacMath{\lim\limits_{x \to +\infty} f(x) = \lim\limits_{x \to +\infty} (x-2)(e^x - 1) = +\infty} لأن: \points{0.50}
+$$\lim\limits_{x \to +\infty} (x-2) = +\infty \quad \text{و} \quad \lim\limits_{x \to +\infty} (e^x - 1) = +\infty \implies (+\infty) \times (+\infty) = +\infty$$
+\end{itemize}
+
+\item \textbf{إيجاد نقط تقاطع المنحنى \bacMath{(C_f)} مع حامل محور الفواصل:} \points{01.00} \\
+نحل المعادلة \bacMath{f(x) = 0}: \points{0.50}
+$$(x-2)(e^x - 1) = 0 \iff x - 2 = 0 \quad \text{أو} \quad e^x - 1 = 0$$
+$$\iff x = 2 \quad \text{أو} \quad e^x = 1 \iff x = 0$$
+إذن المنحنى \bacMath{(C_f)} يقطع حامل محور الفواصل في نقطتين هما: \points{0.50}
+$$A(0; 0) \quad \text{و} \quad B(2; 0)$$
+\end{enumerate}
+
+\item 
+\begin{enumerate}
+\item \textbf{تبيان أن \bacMath{f'(x) = -e^x g(x)} من أجل كل \bacMath{x \in \mathbb{R}}:} \points{01.00} \\
+الدالة \bacMath{f} قابلة للاشتقاق على \bacMath{\mathbb{R}} كجداء ومجموع دوال قابلة للاشتقاق على \bacMath{\mathbb{R}}: \points{0.50}
+$$f'(x) = 1 \cdot e^x + (x-2)e^x - 1 = e^x + (x-2)e^x - 1 = (x-1)e^x - 1$$
+بإخراج \bacMath{-e^x} عاملاً مشتركاً: \points{0.50}
+$$f'(x) = -e^x \left[ \frac{1}{e^x} - (x-1) \right] = -e^x \left[ e^{-x} - x + 1 \right] = -e^x g(x)$$
+وهو المطلوب.
+
+\item \textbf{استنتاج اتجاه تغير الدالة \bacMath{f} وتشكيل جدول تغيراتها:} \points{02.00}
+\begin{itemize}
+\item لدينا من أجل كل \bacMath{x \in \mathbb{R}}: \bacMath{e^x > 0}، وبالتالي فإن \bacMath{-e^x < 0}.
+\item إذن إشارة \bacMath{f'(x)} هي عكس إشارة \bacMath{g(x)}: \points{0.50}
+\begin{itemize}
+\item على المجال \bacMath{]-\infty; \alpha[}: لدينا \bacMath{g(x) > 0} ومنه \bacMath{f'(x) < 0}.
+\item عند \bacMath{x = \alpha}: \bacMath{g(\alpha) = 0} ومنه \bacMath{f'(\alpha) = 0}.
+\item على المجال \bacMath{]\alpha; +\infty[}: لدينا \bacMath{g(x) < 0} ومنه \bacMath{f'(x) > 0}.
+\end{itemize}
+\item \textbf{النتيجة:} الدالة \bacMath{f} متناقصة تماماً على المجال \bacMath{]-\infty; \alpha]} ومتزايدة تماماً على المجال \bacMath{[\alpha; +\infty[}. \points{0.50}
+\item \textbf{جدول تغيرات الدالة \bacMath{f}:} \points{01.00}
+\begin{center}
+\begin{tikzpicture}[xscale=1, yscale=1]
+\draw[line width=0.6pt] (0,0) rectangle (9.0,3.8);
+\draw[line width=0.6pt] (2.2,0) -- (2.2,3.8);
+\draw[line width=0.6pt] (0,3.0) -- (9.0,3.0);
+\draw[line width=0.6pt] (0,2.2) -- (9.0,2.2);
+\node at (1.1,3.4) {\bacMath{x}};
+\node at (3.0,3.4) {\bacMath{-\infty}};
+\node at (5.6,3.4) {\bacMath{\alpha}};
+\node at (8.2,3.4) {\bacMath{+\infty}};
+\node at (1.1,2.6) {\bacMath{f'(x)}};
+\node at (4.3,2.6) {\bacMath{-}};
+\node at (5.6,2.6) {\bacMath{0}};
+\draw[line width=0.5pt] (5.6,2.2) -- (5.6,3.0);
+\node at (6.9,2.6) {\bacMath{+}};
+\node at (1.1,1.1) {\bacMath{f(x)}};
+\node at (3.0,1.75) {\bacMath{+\infty}};
+\node at (5.6,0.35) {\bacMath{f(\alpha)}};
+\node at (8.2,1.75) {\bacMath{+\infty}};
+\draw[->, >=stealth, line width=0.8pt] (3.5,1.6) -- (5.0,0.5);
+\draw[->, >=stealth, line width=0.8pt] (6.2,0.5) -- (7.7,1.6);
+\end{tikzpicture}
+\end{center}
+\end{itemize}
+\end{enumerate}
+
+\item 
+\begin{enumerate}
+\item \textbf{إثبات أن المستقيم \bacMath{(\Delta): y = -x + 2} مقارب مائل للمنحنى \bacMath{(C_f)} عند \bacMath{-\infty}:} \points{01.00}
+$$\lim\limits_{x \to -\infty} \left[ f(x) - (-x + 2) \right] = \lim\limits_{x \to -\infty} \left[ (x-2)e^x - x + 2 - (-x + 2) \right] = \lim\limits_{x \to -\infty} (x-2)e^x \points{0.50}$$
+$$= \lim\limits_{x \to -\infty} \left( x e^x - 2 e^x \right)$$
+بما أن \bacMath{\lim\limits_{x \to -\infty} x e^x = 0} (معطاة) و \bacMath{\lim\limits_{x \to -\infty} e^x = 0}، فإن: \points{0.50}
+$$\lim\limits_{x \to -\infty} \left[ f(x) - y \right] = 0$$
+ومنه المستقيم \bacMath{(\Delta)} ذو المعادلة \bacMath{y = -x + 2} مستقيم مقارب مائل للمنحنى \bacMath{(C_f)} بجوار \bacMath{-\infty}.
+
+\item \textbf{دراسة الوضع النسبي للمنحنى \bacMath{(C_f)} بالنسبة إلى المستقيم \bacMath{(\Delta)}:} \points{01.00} \\
+ندرس إشارة الفرق \bacMath{f(x) - y}:
+$$f(x) - y = (x-2)e^x$$
+بما أن \bacMath{e^x > 0} دوماً على \bacMath{\mathbb{R}}، فإن إشارة \bacMath{f(x) - y} من إشارة \bacMath{x-2}: \points{0.50}
+\begin{itemize}
+\item من أجل \bacMath{x \in ]-\infty; 2[}: \bacMath{x-2 < 0}، إذن المنحنى \bacMath{(C_f)} يقع تحت المستقيم \bacMath{(\Delta)}.
+\item من أجل \bacMath{x = 2}: \bacMath{f(2) - y = 0}، إذن المنحنى \bacMath{(C_f)} يقطع المستقيم \bacMath{(\Delta)} في النقطة \bacMath{B(2; 0)}.
+\item من أجل \bacMath{x \in ]2; +\infty[}: \bacMath{x-2 > 0}، إذن المنحنى \bacMath{(C_f)} يقع فوق المستقيم \bacMath{(\Delta)}.
+\end{itemize}
+\points{0.50}
+\begin{center}
+\begin{tikzpicture}[xscale=1, yscale=1]
+\draw[line width=0.6pt] (0,0) rectangle (9.4,2.8);
+\draw[line width=0.6pt] (2.4,0) -- (2.4,2.8);
+\draw[line width=0.6pt] (0,2.0) -- (9.4,2.0);
+\draw[line width=0.6pt] (0,1.15) -- (9.4,1.15);
+\node at (1.2,2.4) {\bacMath{x}};
+\node at (3.2,2.4) {\bacMath{-\infty}};
+\node at (5.9,2.4) {\bacMath{2}};
+\node at (8.6,2.4) {\bacMath{+\infty}};
+\node at (1.2,1.58) {\bacMath{f(x)-y}};
+\node at (4.15,1.58) {\bacMath{-}};
+\node at (5.9,1.58) {\bacMath{0}};
+\draw[line width=0.5pt] (5.9,1.15) -- (5.9,2.0);
+\node at (7.65,1.58) {\bacMath{+}};
+\node at (1.2,0.58) {\textbf{\footnotesize الوضعية النسبية}};
+\node at (3.75,0.58) {\footnotesize \bacMath{(C_f)} يقع تحت \bacMath{(\Delta)}};
+\draw[line width=0.6pt, fill=gray!12] (5.1,0.08) -- (6.7,0.08) -- (5.9,1.15) -- cycle;
+\node at (5.9,0.45) {\textbf{\footnotesize يقطع}};
+\node at (8.05,0.58) {\footnotesize \bacMath{(C_f)} يقع فوق \bacMath{(\Delta)}};
+\end{tikzpicture}
+\end{center}
+\end{enumerate}
+
+\item \textbf{تبيان أن المنحنى \bacMath{(C_f)} يقبل نقطة انعطاف \bacMath{\Omega} وتعيين إحداثياتها:} \points{01.00} \\
+لدينا المشتقة الأولى: \bacMath{f'(x) = (x-1)e^x - 1}. \\
+الدالة \bacMath{f'} قابلة للاشتقاق على \bacMath{\mathbb{R}} ودالتها المشتقة (المشتقة الثانية لـ \bacMath{f}) هي: \points{0.50}
+$$f''(x) = 1 \cdot e^x + (x-1)e^x - 0 = e^x [1 + x - 1] = x e^x$$
+نبحث عن انعدام وتغير إشارة المشتقة الثانية:
+$$f''(x) = 0 \iff x e^x = 0 \iff x = 0 \quad (\text{لأن } e^x > 0)$$
+\begin{itemize}
+\item على المجال \bacMath{]-\infty; 0[}: \bacMath{x < 0 \implies f''(x) < 0}.
+\item على المجال \bacMath{]0; +\infty[}: \bacMath{x > 0 \implies f''(x) > 0}.
+\end{itemize}
+بما أن المشتقة الثانية \bacMath{f''(x)} تنعدم عند \bacMath{x=0} وتغير إشارتها قبل وبعد الانعدام، فإن المنحنى \bacMath{(C_f)} يقبل نقطة انعطاف \bacMath{\Omega} إحداثياها: \points{0.50}
+$$\Omega(0; f(0)) = \Omega(0; 0)$$
+وهي مبدأ المعلم \bacMath{O}.
+
+\item \textbf{تبيان أن المنحنى \bacMath{(C_f)} يقبل مماساً \bacMath{(T)} موازياً لـ \bacMath{(\Delta)} وتعيين معادلته:} \points{01.50} \\
+المستقيم \bacMath{(\Delta): y = -x + 2} معامل توجيهه هو \bacMath{-1}. \\
+المماس \bacMath{(T)} عند النقطة ذات الفاصلة \bacMath{x_0} يوازي المستقيم \bacMath{(\Delta)} إذا وفقط إذا كان لهما نفس معامل التوجيه:
+$$f'(x_0) = -1$$
+بالتعويض في عبارة المشتقة \bacMath{f'(x_0) = -e^{x_0} g(x_0)}:
+$$-e^{x_0} g(x_0) = -1 \iff e^{x_0} g(x_0) = 1 \iff g(x_0) = \frac{1}{e^{x_0}} = e^{-x_0}$$
+نعوض عبارة \bacMath{g(x_0) = e^{-x_0} - x_0 + 1}:
+$$e^{-x_0} - x_0 + 1 = e^{-x_0} \iff -x_0 + 1 = 0 \iff x_0 = 1$$
+إذن يوجد مماس وحيد \bacMath{(T)} يوازي \bacMath{(\Delta)} عند النقطة ذات الفاصلة \bacMath{x_0 = 1}. \points{0.50} \\
+حساب الترتيب: \points{0.50}
+$$f(1) = (1-2)e^1 - 1 + 2 = -e + 1$$
+معادلة المماس \bacMath{(T)}: \points{0.50}
+$$y = f'(1)(x - 1) + f(1) = -1(x - 1) + (-e + 1) = -x + 1 - e + 1$$
+$$(T): y = -x + 2 - e$$
+
+\item \textbf{تبيان أن \bacMath{f(\alpha) = -\frac{(\alpha-2)^2}{\alpha-1}} واستنتاج حصر لـ \bacMath{f(\alpha)}:} \points{03.00}
+\begin{itemize}
+\item لدينا \bacMath{\alpha} حل للمعادلة \bacMath{g(x) = 0}، أي: \points{0.50}
+$$g(\alpha) = 0 \iff e^{-\alpha} - \alpha + 1 = 0 \iff e^{-\alpha} = \alpha - 1 \iff \frac{1}{e^\alpha} = \alpha - 1 \iff e^\alpha = \frac{1}{\alpha - 1}$$
+نعوض \bacMath{e^\alpha = \frac{1}{\alpha-1}} في عبارة \bacMath{f(\alpha) = (\alpha-2)(e^\alpha-1)}: \points{0.50}
+$$f(\alpha) = (\alpha-2)\left(\frac{1}{\alpha-1} - 1\right) = (\alpha-2)\left(\frac{1 - (\alpha-1)}{\alpha-1}\right) = (\alpha-2)\left(\frac{2-\alpha}{\alpha-1}\right)$$
+$$= -(\alpha-2)\left(\frac{\alpha-2}{\alpha-1}\right) = -\frac{(\alpha-2)^2}{\alpha-1} \points{0.50}$$
+وهو المطلوب.
+
+\item \textbf{استنتاج الحصر:}
+لدينا:
+$$1.27 < \alpha < 1.28$$
+بطرح 1 من أطراف المتراجحة:
+$$0.27 < \alpha - 1 < 0.28 \implies \frac{1}{0.28} < \frac{1}{\alpha - 1} < \frac{1}{0.27} \quad \dots (1) \points{0.50}$$
+بطرح 2 من أطراف المتراجحة:
+$$1.27 - 2 < \alpha - 2 < 1.28 - 2 \implies -0.73 < \alpha - 2 < -0.72$$
+بتربيع الأطراف (أعداد سالبة تماماً):
+$$(-0.72)^2 < (\alpha - 2)^2 < (-0.73)^2 \implies 0.5184 < (\alpha - 2)^2 < 0.5329 \quad \dots (2) \points{0.50}$$
+بضرب المتراجحتين (1) و (2) طرفاً لطرف (الأطراف كلها موجبة تماماً):
+$$\frac{0.5184}{0.28} < \frac{(\alpha - 2)^2}{\alpha - 1} < \frac{0.5329}{0.27}$$
+$$1.8514 < \frac{(\alpha - 2)^2}{\alpha - 1} < 1.9737$$
+بالضرب في \bacMath{-1} (تغيير اتجاه المتراجحة): \points{0.50}
+$$-1.97 < -\frac{(\alpha - 2)^2}{\alpha - 1} < -1.85$$
+أي أن:
+$$-1.97 < f(\alpha) < -1.85$$
+\end{itemize}
+
+\item \textbf{رسم المستقيمين \bacMath{(\Delta)} و \bacMath{(T)} والمنحنى \bacMath{(C_f)}:} \points{02.00} \\
+المستقيم المقارب \bacMath{(\Delta): y = -x + 2} \points{0.50}، المماس \bacMath{(T): y = -x + 2 - e} \points{0.50}، النقطة الحدية الصغرى ذات المماس الأفقي \bacMath{(\alpha; f(\alpha)) \approx (1.28; -1.86)} ونقط التقاطع \bacMath{(0; 0)} و \bacMath{(2; 0)} \points{0.50}، والمنحنى \bacMath{(C_f)} \points{0.50}.
+\begin{center}
+\includegraphics[width=0.65\textwidth]{exo1.png}
+\end{center}
+
+\item \textbf{المناقشة البيانية وحسب قيم الوسيط الحقيقي \bacMath{m} لعدد وإشارة حلول المعادلة:} \points{03.50}
+$$(x-2)(e^x - 1) + x = m \iff (x-2)(e^x - 1) = -x + m \iff f(x) = -x + m$$
+حلول هذه المعادلة هي فواصل نقط تقاطع المنحنى \bacMath{(C_f)} مع المستقيمات \bacMath{(\Delta_m)} ذات المعادلة: \points{0.50}
+$$y = -x + m$$
+وهي مستقيمات متوازية معامل توجيه كل منها هو \bacMath{-1} (توازي المستقيم المقارب \bacMath{(\Delta): y = -x + 2} والمماس \bacMath{(T): y = -x + 2 - e}).
+المناقشة بيانية مائلة:
+\begin{itemize}
+\item \textbf{إذا كان \bacMath{m \in ]-\infty; 2-e[}:} المستقيم \bacMath{(\Delta_m)} يقع تماماً تحت المماس \bacMath{(T)}، وبالتالي لا يقطع المنحنى \bacMath{(C_f)} في أية نقطة. \\
+\textbf{المعادلة لا تقبل حلولاً}. \points{0.50}
+
+\item \textbf{إذا كان \bacMath{m = 2-e}:} المستقيم \bacMath{(\Delta_m)} ينطبق تماماً على المماس \bacMath{(T)}، ويقطع المنحنى في نقطة وحيدة هي نقطة التماس ذات الفاصلة \bacMath{x = 1 > 0}. \\
+\textbf{المعادلة تقبل حلاً وحيداً موجباً (مضاعفاً)}. \points{0.50}
+
+\item \textbf{إذا كان \bacMath{m \in ]2-e; 0[}:} المستقيم \bacMath{(\Delta_m)} يقطع المنحنى \bacMath{(C_f)} في نقطتين تقع فواصلاهما على اليمين من محور التراتيب (\bacMath{x_1 > 0} و \bacMath{x_2 > 0}). \\
+\textbf{المعادلة تقبل حلين موجبين متمايزين}. \points{0.50}
+
+\item \textbf{إذا كان \bacMath{m = 0}:} المستقيم \bacMath{(\Delta_0)} يمر بالمبدأ \bacMath{O(0; 0)}، ويقطع المنحنى في نقطتين: إحداهما هي المبدأ والأخرى فاصلتها موجبة. \\
+\textbf{المعادلة تقبل حلين: أحدهما معدوم (\bacMath{x=0}) والآخر موجب تماماً}. \points{0.50}
+
+\item \textbf{إذا كان \bacMath{m \in ]0; 2[}:} المستقيم \bacMath{(\Delta_m)} يقطع المنحنى \bacMath{(C_f)} في نقطتين: إحداهما فاصلتها سالبة والأخرى فاصلتها موجبة (\bacMath{x_1 < 0 < x_2}). \\
+\textbf{المعادلة تقبل حلين مختلفين في الإشارة (أحدهما موجب والآخر سالب)}. \points{0.50}
+
+\item \textbf{إذا كان \bacMath{m \in [2; +\infty[}:} المستقيم \bacMath{(\Delta_m)} يقطع المنحنى \bacMath{(C_f)} في نقطة واحدة فقط فاصلتها موجبة تماماً (\bacMath{x > 0})، لأن المنحنى يقع تحت المقارب \bacMath{(\Delta)} عند \bacMath{-\infty}. \\
+\textbf{المعادلة تقبل حلاً وحيداً موجباً}. \points{0.50}
+\end{itemize}
+
+\end{enumerate}
+
+\end{document}
+
